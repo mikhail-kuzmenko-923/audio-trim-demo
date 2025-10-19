@@ -9,9 +9,10 @@ import SwiftUI
 
 @main
 struct audio_trim_demoApp: App {
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AudioTrimDemoView()
         }
     }
 }
